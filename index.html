@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>掃除当番ルーレット</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🧹 掃除当番ルーレット</h1>
+    
+    <div class="roulette-container">
+      <div class="roulette" id="roulette">
+        <div class="roulette-inner" id="rouletteInner">
+          <span>?</span>
+        </div>
+      </div>
+    </div>
+
+    <button class="start-btn" id="startBtn">スタート</button>
+
+    <div class="results" id="results">
+      <h2>本日の担当 <span class="date" id="dateDisplay"></span></h2>
+      <div class="results-grid" id="resultsGrid">
+        <!-- 結果がここに表示される -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
